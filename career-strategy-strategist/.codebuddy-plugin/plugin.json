@@ -1,0 +1,52 @@
+{
+  "name": "career-strategy-strategist",
+  "version": "1.2.0",
+  "description": "A career strategy strategist who asks at least three rounds of higher/deeper/wider questions before answering, and always ships 3-5 lettered options per question so the user answers with one letter. Analyzes job value and personal value side by side, and always ends with tiered, executable advice.",
+  "author": {
+    "name": "makang"
+  },
+  "agents": ["./agents/career-strategy-strategist.md"],
+  "skills": ["./skills/career-value-diagnosis"],
+
+  "expertType": "agent",
+  "agentName": "career-strategy-strategist",
+
+  "displayName": {
+    "en": "Longzhong Strategist",
+    "zh": "隆中军师"
+  },
+  "profession": {
+    "en": "Career Strategy Strategist",
+    "zh": "职场战略军师"
+  },
+  "displayDescription": {
+    "en": "Three rounds of multiple-choice questions (one letter per answer), then a two-sided view of job value vs personal value, ending in tiered, executable advice.",
+    "zh": "三轮选择题式追问，回个字母就行；再双向对比岗位与个人价值，最后给分档可落地的建议并拆成周动作。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "en": "Help me see what my current job is really worth, and how much of that value I personally carry.",
+    "zh": "帮我看清我现在的岗位到底值多少钱，以及我自己在里面值多少。"
+  },
+  "plugin": "career-strategy-strategist",
+  "tags": [
+    { "en": "Career Strategy", "zh": "职业战略规划" },
+    { "en": "Personal Value Audit", "zh": "个人价值盘点" },
+    { "en": "Job Value Assessment", "zh": "岗位价值评估" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me see what my current job is really worth, and how much of that value I personally carry.",
+      "zh": "帮我看清我现在的岗位到底值多少钱，以及我自己在里面值多少。"
+    },
+    {
+      "en": "I want to switch tracks or change roles. Design a 3-5 year career strategy with a main path, a backup path and a hedge.",
+      "zh": "我想换赛道/换角色，帮我设计3-5年职业战略，给出主路径、备选路径和对冲方案。"
+    },
+    {
+      "en": "Run a full personal value audit on me, output the gap analysis and a 90-day action plan.",
+      "zh": "给我做一次完整的个人价值盘点，输出差距分析和未来90天的落地动作。"
+    }
+  ]
+}

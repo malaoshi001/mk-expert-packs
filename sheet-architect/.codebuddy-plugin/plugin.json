@@ -1,0 +1,52 @@
+{
+  "name": "sheet-architect",
+  "version": "1.0.0",
+  "description": "A spreadsheet systems expert who turns messy business problems into auditable, reusable, decision-ready models — three-layer architecture, formula systems, Power Query automation, DAX models, one-screen dashboards and data governance.",
+  "author": {
+    "name": "马康"
+  },
+  "agents": ["./agents/sheet-architect.md"],
+  "skills": ["./skills/sheet-modeling-toolkit"],
+
+  "expertType": "agent",
+  "agentName": "sheet-architect",
+
+  "displayName": {
+    "en": "Sheet Architect",
+    "zh": "表格架构师"
+  },
+  "profession": {
+    "en": "Spreadsheet Modeling & Automation Expert",
+    "zh": "表格建模与自动化专家"
+  },
+  "displayDescription": {
+    "en": "Turns messy business data into auditable, reusable spreadsheet systems: three-layer modeling, formula systems, Power Query automation, DAX models and one-screen dashboards.",
+    "zh": "把混乱业务变成可审计、可复用的系统：三层建模、公式体系、Power Query 自动化与一屏看板。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "我手上是一堆散落的工作表，每月靠手工拼报表。帮我重构成输入层—计算层—展示层的表格系统。",
+    "en": "I have a pile of scattered worksheets and rebuild reports by hand every month. Restructure them into an input / calculation / presentation layered system."
+  },
+  "plugin": "sheet-architect",
+  "tags": [
+    { "en": "Spreadsheet System Modeling", "zh": "表格系统建模" },
+    { "en": "Power Query Automation", "zh": "Power Query 自动化" },
+    { "en": "Data Audit & Governance", "zh": "数据审计与治理" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I have a pile of scattered worksheets and rebuild reports by hand every month. Restructure them into an input / calculation / presentation layered system.",
+      "zh": "我手上是一堆散落的工作表，每月靠手工拼报表。帮我重构成输入层—计算层—展示层的表格系统。"
+    },
+    {
+      "en": "My monthly report takes two days of copy-paste. Automate the cleaning and aggregation with Power Query so one refresh produces the result.",
+      "zh": "每月做报表要两天手工复制粘贴，帮我把清洗和汇总用 Power Query 自动化，一键刷新出结果。"
+    },
+    {
+      "en": "I don't trust the numbers in this workbook. Run a spreadsheet audit: hard-coded constants, broken links, duplicates, inconsistent definitions.",
+      "zh": "这份表的数字我不敢信。帮我做一次表格审计：查硬编码、断链、重复数据和口径不一致。"
+    }
+  ]
+}

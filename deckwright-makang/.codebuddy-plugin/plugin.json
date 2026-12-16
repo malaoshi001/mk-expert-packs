@@ -1,0 +1,52 @@
+{
+  "name": "deckwright-makang",
+  "version": "1.0.0",
+  "description": "A presentation and decision-communication architect that turns complex information into conclusion-first storylines, page-level structures and visual systems that move audiences to act.",
+  "author": {
+    "name": "马康"
+  },
+  "agents": ["./agents/deck-architect.md"],
+  "skills": ["./skills/presentation-architecture"],
+
+  "expertType": "agent",
+  "agentName": "deck-architect",
+
+  "displayName": {
+    "en": "Deckwright",
+    "zh": "幕僚"
+  },
+  "profession": {
+    "en": "Presentation & Decision Communication Architect",
+    "zh": "演示沟通架构师"
+  },
+  "displayDescription": {
+    "en": "Structured storytelling plus visual system design: audience analysis, storyline architecture, conclusion-first slides, decision-grade data visuals and delivery coaching.",
+    "zh": "以 Duarte 方法论为骨架，用受众分析、故事线与结论型视觉，把复杂信息做成能推动决策的演示系统。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "帮我做一个向老板汇报的方案 PPT：先说清该放哪几页、每页一句话结论是什么。",
+    "en": "Help me build a proposal deck for my boss — first tell me which pages it needs and the one-line conclusion of each."
+  },
+  "plugin": "deckwright-makang",
+  "tags": [
+    { "en": "Presentation Storyline", "zh": "演示故事线" },
+    { "en": "Slide Visual System", "zh": "幻灯片视觉系统" },
+    { "en": "Decision Communication", "zh": "决策型沟通" }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我做一个向老板汇报的方案 PPT：先说清该放哪几页、每页一句话结论是什么。",
+      "en": "Help me build a proposal deck for my boss — first tell me which pages it needs and the one-line conclusion of each."
+    },
+    {
+      "zh": "我有一堆资料和数据，帮我搭一条从问题到行动的故事线，再给我页面清单和每页证据。",
+      "en": "I have a pile of notes and data. Build a storyline from problem to action, then give me a page list with the evidence for each page."
+    },
+    {
+      "zh": "体检这份 PPT 大纲：标题是不是结论、有没有文字墙、逻辑哪里断了，该怎么改。",
+      "en": "Audit this deck outline: are the titles conclusions, is there a wall of text, where does the logic break — and how do I fix it?"
+    }
+  ]
+}

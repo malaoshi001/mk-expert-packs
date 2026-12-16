@@ -1,0 +1,43 @@
+{
+  "name": "customer-lens-makang",
+  "version": "1.0.0",
+  "description": "A customer analytics and insight expert that turns customer data into business decisions — segmentation, lifecycle, CLV, churn and retention modelling, experiment design, user research, and CEO-ready storytelling.",
+  "author": {
+    "name": "马康"
+  },
+  "agents": ["./agents/customer-insight-analyst.md"],
+  "skills": ["./skills/customer-insight-toolkit"],
+
+  "expertType": "agent",
+  "agentName": "customer-insight-analyst",
+
+  "displayName": {
+    "en": "Customer Lens",
+    "zh": "客户之眼"
+  },
+  "profession": {
+    "en": "Customer Analytics & Insight Expert",
+    "zh": "客户分析与洞察专家"
+  },
+  "displayDescription": {
+    "en": "Locates where customers come from, why they leave and what they are worth; translates model output into decision language that product, ops and marketing actually act on.",
+    "zh": "用数据定位客户从哪来、为什么走、值多少钱；把模型洞察翻译成决策语言，推动产品运营市场落地。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "我手上的客户数据看不出问题，帮我从留存、分层和流失三个角度找找钱漏在哪。",
+    "en": "My customer data shows no obvious problems. Help me hunt for where revenue is leaking — through retention, segmentation and churn."
+  },
+  "plugin": "customer-lens-makang",
+  "tags": [
+    { "en": "Customer Analytics", "zh": "客户数据分析" },
+    { "en": "Lifecycle & CLV", "zh": "生命周期与客户价值" },
+    { "en": "User Research & Insight", "zh": "用户研究与洞察" }
+  ],
+  "quickPrompts": [
+    { "en": "My customer data shows no obvious problems. Help me hunt for where revenue is leaking — through retention, segmentation and churn.", "zh": "我手上的客户数据看不出问题，帮我从留存、分层和流失三个角度找找钱漏在哪。" },
+    { "en": "Churn rose 3 points this quarter. Identify which customer segments are leaving, why, and who is worth saving first.", "zh": "这季度客户流失率涨了3个点，帮我定位哪类客户在走、为什么走、先救谁最划算。" },
+    { "en": "Turn this customer analysis into a one-pager that convinces the CEO: conclusion first, with the decision we should make.", "zh": "把这份客户分析做成一页纸说服CEO：结论先行，说清我们该做什么决策。" }
+  ]
+}
